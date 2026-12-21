@@ -21,10 +21,10 @@
       "disabled": true
     },
     "explore": {
-      "model": "claude-agent/sonnet"
+      "model": "claude-agent/sonnet#high"
     },
     "general": {
-      "model": "claude-agent/sonnet"
+      "model": "claude-agent/sonnet#high"
     },
     "title": {
       "model": "opencode-go/hy4-flash"

@@ -7,16 +7,16 @@ These rules apply to every coding agent in every project. A project's own `AGENT
 
 | Agent | Model | Job |
 | --- | --- | --- |
-| `assistant` (primary) | Opus 5.5 (high) | Browser, research, Agent Reach, Composio. Works in `~/Assistant`. |
+| `assistant` (primary) | Opus 5.6 (high) | Browser, research, Agent Reach, Composio. Works in `~/Assistant`. |
 | `builder` (default, primary) | GPT-6.2 Sol (high) | Does the work itself in the current checkout. May use `explore` and `general`. |
-| `team-lead` (primary) | Opus 5.5 (high) | For work worth splitting: plans, launches workers and the reviewer, integrates, reports. |
+| `team-lead` (primary) | Opus 5.6 (high) | For work worth splitting: plans, launches workers and the reviewer, integrates, reports. |
 | `antigravity` (primary) | Antigravity ACP / Gemini 4 Hydrogen | Native Antigravity session (`agy acp`) with OpenCode as harness only, T3-Code-style. The antigravity provider is reserved for this agent; no other agent may launch it or use its models. |
-| `app-worker`, `frontend-worker`, `android-worker`, `devops-worker` | Sonnet 5.5 (high) | Build one scoped task in their own worktree and open a PR. |
-| `qa-worker` | Sonnet 5.5 (high) | Proves a change works; reports evidence. |
-| `cyber-worker` | Sonnet 5.5 (high) | Security audits, hardening, dependency and secrets checks. |
-| `reviewer` | Sonnet 5.5 (high) | Independent read-only review of a PR. Uses `review-pass` for the two review axes. |
+| `app-worker`, `frontend-worker`, `android-worker`, `devops-worker` | Sonnet 5.6 (high) | Build one scoped task in their own worktree and open a PR. |
+| `qa-worker` | Sonnet 5.6 (high) | Proves a change works; reports evidence. |
+| `cyber-worker` | Sonnet 5.6 (high) | Security audits, hardening, dependency and secrets checks. |
+| `reviewer` | Sonnet 5.6 (high) | Independent read-only review of a PR. Uses `review-pass` for the two review axes. |
 
-Only `team-lead` launches workers and the reviewer. `builder` uses OpenAI; the workers, the reviewer, `review-pass` and the shared `explore` and `general` subagents use Sonnet 5.5 through Claude Agent, as do `team-lead` and Assistant (Opus 5.5). OpenCode Go still handles title, summary and compaction.
+Only `team-lead` launches workers and the reviewer. `builder` uses OpenAI; the workers, the reviewer, `review-pass` and the shared `explore` and `general` subagents use Sonnet 5.6 through Claude Agent, as do `team-lead` and Assistant (Opus 5.6). OpenCode Go still handles title, summary and compaction.
 
 ## Ponytail
 
