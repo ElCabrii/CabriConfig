@@ -13,7 +13,7 @@ Before planning or writing code in a repo, read its `TRD.md`. Plan within it: th
 
 ## When it is missing
 
-Only a primary agent (`build`, `plan` or `orchestrator`) drafts one, because the user must approve it.
+Only the agent talking to the user drafts one, never a subagent, because the user must approve it.
 
 1. Read the codebase: manifests and lockfiles, entry points, config (`cloudflare.config.ts`, `wrangler.*`, `buf.yaml`, `drizzle.config.*`, `pnpm-workspace.yaml`), the schema, the proto files and the tests.
 2. Fill `TRD.template.md` (next to this file). Describe what exists. Where the code is silent, start from the default stack in the global `AGENTS.md`, and list every deviation from it under **Stack** with its reason. Put unknowns under **Open questions** instead of guessing.
