@@ -1,6 +1,6 @@
 {
   "$schema": "https://opencode.ai/config.json",
-  "model": "openai/gpt-6.2-sol",
+  "model": "claude-agent/opus",
   "default_agent": "builder",
   "update": "notify",
   "experimental": {
